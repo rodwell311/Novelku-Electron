@@ -1,0 +1,25 @@
+{
+  "name": "novelku-electron",
+  "version": "1.0.0",
+  "description": "Electron wrapper untuk Novelku (rodwell311.github.io/Novelku)",
+  "author": "Rodwell",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "electron": "33.0.2",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "io.github.rodwell311.novelku",
+    "productName": "Novelku",
+    "linux": {
+      "target": ["dir"],
+      "category": "Network"
+    }
+  }
+}
